@@ -1,4 +1,6 @@
 #¿Cómo crear un repositorio en Github?
+#NOTA: Acabo de cambiar de computadora... Estoy haciendo todo, por eso este solo se ve copiado
+#y pegado, el archivo "bueno" o "demostracion de actividad en clase" es GITHUB
 
 usethis::use_git()
 #No cargara toda la libreria, unicamente solo tilozara una funcion especifica de ese paquete. 
